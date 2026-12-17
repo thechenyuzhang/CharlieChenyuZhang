@@ -4,6 +4,7 @@ I build tools for learning and study what people do after an AI system responds.
 
 [Personal site](https://www.chenyuzhang.com/) · [LinkedIn](https://www.linkedin.com/in/thechenyuzhang) · [GitHub](https://github.com/thechenyuzhang) · [X](https://x.com/chenyuzhang)
 
+<!-- project-catalog:start -->
 ## Projects
 
 [Search all 100 projects](https://www.chenyuzhang.com/#projects) · [Nine illustrated case studies](#nine-illustrated-case-studies)
@@ -11,7 +12,7 @@ I build tools for learning and study what people do after an AI system responds.
 <details>
 <summary><strong>Research</strong> · 21 projects</summary>
 
-- **[HARF · Human Agency, Reasoning & Futures](https://github.com/thechenyuzhang/project-HARF)** · Dec 2026<br>
+- **[HARF · Human Agency, Reasoning &amp; Futures](https://github.com/thechenyuzhang/project-HARF)** · Dec 2026<br>
   Explore a timeline of personal accounts of how AI shaped a decision, with each contributor’s chosen credit.
 - **[Jev · Paper Trading](https://github.com/thechenyuzhang/jev-trading)** · Nov 2026<br>
   What happens to a simulated portfolio when 28 of 35 positions have no closing quote?
@@ -286,18 +287,7 @@ I build tools for learning and study what people do after an AI system responds.
 </details>
 
 </details>
-
-<details>
-<summary>Repository notes · 6</summary>
-
-- [Content Tower](https://github.com/thechenyuzhang/content-tower) · Name only
-- [DocumentAI](https://github.com/thechenyuzhang/DocumentAI) · Name only
-- [Hummer · Fiery Topaz](https://github.com/thechenyuzhang/hummer-fiery-topaz) · Announcement only
-- [Iceburg · Blender](https://github.com/thechenyuzhang/IceburgBlenderProject) · Archive note, external files unverified
-- [joeywang](https://github.com/thechenyuzhang/joeywang) · Name only
-- [Reproducibility materials](https://github.com/thechenyuzhang/uist2026-for-reproducibility) · Checklist only, no released study
-
-</details>
+<!-- project-catalog:end -->
 
 ## Nine illustrated case studies
 

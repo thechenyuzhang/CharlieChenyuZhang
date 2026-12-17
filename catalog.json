@@ -1,0 +1,1441 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "slug": "harf",
+      "title": "HARF · Human Agency, Reasoning & Futures",
+      "description": "Explore a timeline of personal accounts of how AI shaped a decision, with each contributor’s chosen credit.",
+      "category": "research",
+      "date": "2026-12-14",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/project-HARF"
+        }
+      ]
+    },
+    {
+      "slug": "demo-videos",
+      "title": "Four AI Product Demos",
+      "description": "Watch a paper reader reveal its sources, a kitchen confirm an order and two more recorded walkthroughs.",
+      "category": "products",
+      "date": "2026-12-08",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/4-demo-videos"
+        }
+      ]
+    },
+    {
+      "slug": "jev",
+      "title": "Jev · Paper Trading",
+      "description": "What happens to a simulated portfolio when 28 of 35 positions have no closing quote?",
+      "category": "research",
+      "date": "2026-11-19",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/jev-trading"
+        }
+      ]
+    },
+    {
+      "slug": "node-health",
+      "title": "Node.js Service Scaffold",
+      "description": "A design exercise on how to tell whether a server can respond and whether its database is ready.",
+      "category": "engineering",
+      "date": "2026-11-05",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/node-local-setup"
+        }
+      ]
+    },
+    {
+      "slug": "quickbite",
+      "title": "QuickBite",
+      "description": "Switch accounts in a restaurant demo to see which favorites and cart items follow the diner.",
+      "category": "products",
+      "date": "2026-10-21",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/QuickBite"
+        }
+      ]
+    },
+    {
+      "slug": "wish-agent",
+      "title": "Wish Agent",
+      "description": "A design exercise on choosing a weekend activity when travel counts against the time budget.",
+      "category": "agents",
+      "date": "2026-10-12",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/wish-agent"
+        }
+      ]
+    },
+    {
+      "slug": "campus",
+      "title": "Campus · Federated Learning",
+      "description": "Three simulated schools train TinyLlama on one machine. How much influence should each school have?",
+      "category": "research",
+      "date": "2026-09-21",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/uga-federated-learning"
+        }
+      ]
+    },
+    {
+      "slug": "networkai",
+      "title": "NetworkAI",
+      "description": "Save a post, start a draft and switch accounts to see which parts of a social feed persist.",
+      "category": "products",
+      "date": "2026-09-14",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/NetworkAI"
+        }
+      ]
+    },
+    {
+      "slug": "label-shift",
+      "title": "When Does a Cat Become a Dog?",
+      "description": "In four blends, the classifier switched labels only after a dog was clearly visible in the image.",
+      "category": "research",
+      "date": "2026-09-14",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/Adversarial-Image-Attacks"
+        }
+      ]
+    },
+    {
+      "slug": "assistant-bridge",
+      "title": "Codex Claude Bridge",
+      "description": "A design note on what to share with a second assistant reviewing a single sentence.",
+      "category": "agents",
+      "date": "2026-08-15",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/codex-claude-bridge"
+        }
+      ]
+    },
+    {
+      "slug": "matcha-cafe",
+      "title": "A Matcha Café at Golden Hour",
+      "description": "Walk through a Three.js café and compare how light falls on either side of the doorway.",
+      "category": "creative",
+      "date": "2026-06-14",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/fable-gogh"
+        }
+      ]
+    },
+    {
+      "slug": "fablecode",
+      "title": "FableCode",
+      "description": "Try a Two Sum shortcut that passes the samples, then discover which hidden test breaks it.",
+      "category": "education",
+      "date": "2026-06-10",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/fable-leetcode"
+        }
+      ]
+    },
+    {
+      "slug": "market-sentiment",
+      "title": "Financial News Sentiment",
+      "description": "Follow 258 news records through deduplication and see which 237 articles remain for sentiment analysis.",
+      "category": "research",
+      "date": "2026-04-24",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/northeastern-sentiment-research-pipeline"
+        }
+      ]
+    },
+    {
+      "slug": "kitchen",
+      "title": "A Kitchen Ordering Demo",
+      "description": "What happens to a customer’s cart when the kitchen removes a dish during checkout?",
+      "category": "education",
+      "date": "2026-03-21",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/laioffer-vibe-coding-demo"
+        }
+      ]
+    },
+    {
+      "slug": "cloud-course",
+      "title": "Teaching Cloud Architecture",
+      "description": "A 15-week course plan asks students to defend a design and revise it after critique.",
+      "category": "education",
+      "date": "2026-03-09",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/ict6480"
+        }
+      ]
+    },
+    {
+      "slug": "hummer-auth",
+      "title": "Hummer Auth",
+      "description": "Follow a session from sign-in to logout and check when a refresh token can still renew access.",
+      "category": "engineering",
+      "date": "2026-03-05",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/hummer-auth"
+        }
+      ]
+    },
+    {
+      "slug": "productflow",
+      "title": "ProductFlow",
+      "description": "Trace a user interview to a proposed change and see how unestimated work affects a project plan.",
+      "category": "products",
+      "date": "2026-02-12",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/productflow"
+        }
+      ]
+    },
+    {
+      "slug": "agent-sources",
+      "title": "Agent AI · Checking Sources",
+      "description": "Compare two ways to answer from a PDF and the web. Who decides when to search?",
+      "category": "agents",
+      "date": "2025-12-06",
+      "archive": false,
+      "links": [
+        {
+          "label": "Direct search",
+          "href": "https://github.com/thechenyuzhang/agentai-mcp-prep"
+        },
+        {
+          "label": "Agent search",
+          "href": "https://github.com/thechenyuzhang/laioffer-agentai-prep"
+        }
+      ]
+    },
+    {
+      "slug": "vlm-homework",
+      "title": "MIT ACMMI · VLM Lab",
+      "description": "Fine-tune a vision-language model on a custom image set in Google Colab.",
+      "category": "education",
+      "date": "2025-11-03",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/acmmi-vlm-homework"
+        }
+      ]
+    },
+    {
+      "slug": "boccia",
+      "title": "Sandra Boccia’s Portfolio",
+      "description": "Navigate seven sections of a speaker’s portfolio from one shared desktop and mobile menu.",
+      "category": "products",
+      "date": "2025-10-29",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/sandra-boccia-website"
+        }
+      ]
+    },
+    {
+      "slug": "reddit-archive",
+      "title": "Stanford HAI · Reddit Archive",
+      "description": "Collect Reddit posts by community and date range, then export them for analysis.",
+      "category": "research",
+      "date": "2025-10-14",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/hai-raddit-crawler"
+        }
+      ]
+    },
+    {
+      "slug": "chrome-overlay",
+      "title": "Chrome Overlay",
+      "description": "Pause a browser task and compare the time of the click with the next worker checkpoint.",
+      "category": "agents",
+      "date": "2025-09-26",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/chrome-overlay-mvp"
+        }
+      ]
+    },
+    {
+      "slug": "fluid-tuning",
+      "title": "Fluid Interfaces · Fine-Tuning",
+      "description": "Automate OpenAI fine-tuning experiments for the MIT Media Lab.",
+      "category": "research",
+      "date": "2025-09-26",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/fluid-interface-openai-finetuning"
+        }
+      ]
+    },
+    {
+      "slug": "browser-agent",
+      "title": "Browser Agent",
+      "description": "A form accepts an invented phone number. Should the agent get credit for finishing it?",
+      "category": "agents",
+      "date": "2025-09-23",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/browser-agent-experiment"
+        }
+      ]
+    },
+    {
+      "slug": "agency-dashboard",
+      "title": "LLM Agency Dashboard",
+      "description": "A probe predicted the same label for all 60 examples. See what its accuracy concealed.",
+      "category": "research",
+      "date": "2025-09-23",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/agency-chatbot-llm-dashboard"
+        }
+      ]
+    },
+    {
+      "slug": "she-rockets",
+      "title": "SheRockets",
+      "description": "Change a rocket design and compare flight predictions. See which concepts 125 parents preferred.",
+      "category": "education",
+      "date": "2025-08-23",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/SheRockets"
+        }
+      ]
+    },
+    {
+      "slug": "buildathon",
+      "title": "Five Projects in Five Hours",
+      "description": "Build five prototypes solo with help from AI agents at a timed buildathon.",
+      "category": "agents",
+      "date": "2025-08-16",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/chenyu-buildathon-081625"
+        }
+      ]
+    },
+    {
+      "slug": "tutoring-affect",
+      "title": "Affect in AI Tutoring",
+      "description": "Two models agreed on the strongest emotion in 43.1% of comparable turns. What changes on student turns?",
+      "category": "research",
+      "date": "2025-08-15",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/llm-ensemble-affective-tutoring"
+        }
+      ]
+    },
+    {
+      "slug": "gaped-personas",
+      "title": "GAPED · Persona Judgments",
+      "description": "Compare ratings on a shared set of images across 20 persona prompts.",
+      "category": "research",
+      "date": "2025-08-11",
+      "archive": false,
+      "links": [
+        {
+          "label": "Case study",
+          "href": "https://github.com/thechenyuzhang/CharlieChenyuZhang/tree/main/cases/gaped-personas"
+        }
+      ]
+    },
+    {
+      "slug": "reflection-assessment",
+      "title": "Equitable Reflection Assessment",
+      "description": "Check whose reflections received the largest scoring errors in the session with the best average.",
+      "category": "research",
+      "date": "2025-07-29",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/equitable-reflection-assessment"
+        }
+      ]
+    },
+    {
+      "slug": "image-segmentation",
+      "title": "Stanford HAI · Object Extraction",
+      "description": "Isolate objects in photos and export individual cutouts.",
+      "category": "research",
+      "date": "2025-07-18",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/hai-object-extraction"
+        }
+      ]
+    },
+    {
+      "slug": "digest-design",
+      "title": "Does a Digest Need Another Agent?",
+      "description": "A design exercise for testing whether a second reviewer catches unsupported claims in a reading digest.",
+      "category": "agents",
+      "date": "2025-06-13",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/do-i-need-agentic-ai"
+        }
+      ]
+    },
+    {
+      "slug": "citation-review",
+      "title": "Who Checks a Revised Citation?",
+      "description": "A proposed experiment compares how sequential and parallel editing affect the evidence behind a claim.",
+      "category": "agents",
+      "date": "2025-06-13",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/multi-agent-collaboration-patterns"
+        }
+      ]
+    },
+    {
+      "slug": "journal-prompts",
+      "title": "Stanford HAI · Journaling Prompts",
+      "description": "Use a team of agents to collect and organize journaling prompts from the web.",
+      "category": "research",
+      "date": "2025-06-10",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/hai-crawler"
+        }
+      ]
+    },
+    {
+      "slug": "dawn",
+      "title": "DAWN",
+      "description": "Group overlapping AI news stories and summarize them in one email digest.",
+      "category": "agents",
+      "date": "2025-04-27",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/dawn"
+        }
+      ]
+    },
+    {
+      "slug": "wellness-wheel",
+      "title": "Eudaimonia · Wellness Wheel",
+      "description": "A sketch of how two weeks with the same average can feel very different.",
+      "category": "education",
+      "date": "2025-04-02",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/eudaimonia"
+        }
+      ]
+    },
+    {
+      "slug": "mcp-tools",
+      "title": "MCP Tool Sandbox",
+      "description": "Explore how an agent discovers and combines external tools.",
+      "category": "agents",
+      "date": "2025-03-29",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/mcp-experiment"
+        }
+      ]
+    },
+    {
+      "slug": "supplier-quotes",
+      "title": "Comparing Supplier Quotes",
+      "description": "A worked example shows when shipping costs erase the savings from buying chairs in bulk.",
+      "category": "agents",
+      "date": "2025-03-23",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/procurement-agentic-workflow"
+        }
+      ]
+    },
+    {
+      "slug": "multibench",
+      "title": "MultiBench",
+      "description": "Compare language, audio and vision models and see how removing neutral examples changes the score.",
+      "category": "research",
+      "date": "2025-03-22",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/MultiBench"
+        }
+      ]
+    },
+    {
+      "slug": "crewai-research",
+      "title": "CrewAI Research and Planning",
+      "description": "Use agents to write research reports or turn a product idea into requirements.",
+      "category": "agents",
+      "date": "2025-02-22",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/crewai-pm-deepresearch"
+        }
+      ]
+    },
+    {
+      "slug": "report-handoff",
+      "title": "CrewAI · From Notes to Reports",
+      "description": "Check which claims a reporting agent adds when it expands a researcher’s notes.",
+      "category": "agents",
+      "date": "2025-02-16",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/crewai-experiment"
+        }
+      ]
+    },
+    {
+      "slug": "creative-coding",
+      "title": "MIT · Recreating the Past",
+      "description": "Use p5.js to study repetition in motion and in a still grid of colors.",
+      "category": "creative",
+      "date": "2025-02-10",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/MIT-MAS-S63"
+        }
+      ]
+    },
+    {
+      "slug": "distributed-computing",
+      "title": "Harvard · Distributed Computing",
+      "description": "Compare chat protocols and build replicated services that tolerate failures.",
+      "category": "engineering",
+      "date": "2025-02-07",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/COMPSCI-2620"
+        }
+      ]
+    },
+    {
+      "slug": "nextai",
+      "title": "NextAI · PDF Selection",
+      "description": "Two uploads share a filename. Trace how the server decides which document answers a question.",
+      "category": "engineering",
+      "date": "2024-08-04",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/laioffer-nextai-be-example"
+        }
+      ]
+    },
+    {
+      "slug": "loong",
+      "title": "Loong.Academy · Course Directory",
+      "description": "Students can open the course planner by keyboard. Two proposed assistants appear as previews.",
+      "category": "education",
+      "date": "2024-07-14",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/loonge-academy-coming-soon"
+        }
+      ]
+    },
+    {
+      "slug": "pytutor-zoom",
+      "title": "PyTutor · Live Discussion",
+      "description": "Let learners join a Zoom discussion from inside the tutoring interface.",
+      "category": "education",
+      "date": "2024-07-12",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/mit_media_lab_pytutor_zoom_poc"
+        }
+      ]
+    },
+    {
+      "slug": "decentralized-ai",
+      "title": "Decentralized AI",
+      "description": "A webinar brief asks how two clinics might learn together while retaining control of their own records.",
+      "category": "education",
+      "date": "2024-07-11",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/decai-webinar"
+        }
+      ]
+    },
+    {
+      "slug": "apesia",
+      "title": "HGSE APESIA",
+      "description": "I served as Sponsorship Chair. The site connects team profiles with events including EdSpark 2023.",
+      "category": "products",
+      "date": "2024-06-22",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/hgse-apesia"
+        }
+      ]
+    },
+    {
+      "slug": "around-web",
+      "title": "Around Web",
+      "description": "See how a media search handles two requests that finish in reverse order.",
+      "category": "engineering",
+      "date": "2024-03-02",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/202312-around-web"
+        }
+      ]
+    },
+    {
+      "slug": "word-game",
+      "title": "Academic Word Game",
+      "description": "Choose a definition and inspect feedback without counting a second attempt.",
+      "category": "education",
+      "date": "2023-12-26",
+      "archive": false,
+      "links": [
+        {
+          "label": "Case study",
+          "href": "https://github.com/thechenyuzhang/CharlieChenyuZhang/tree/main/cases/word-game"
+        }
+      ]
+    },
+    {
+      "slug": "advisor-board",
+      "title": "AI Advisory Board",
+      "description": "Compare advice and discussion while holding a decision brief fixed.",
+      "category": "agents",
+      "date": "2023-12-26",
+      "archive": false,
+      "links": [
+        {
+          "label": "Case study",
+          "href": "https://github.com/thechenyuzhang/CharlieChenyuZhang/tree/main/cases/advisor-board"
+        }
+      ]
+    },
+    {
+      "slug": "icebreaking",
+      "title": "Icebreaking",
+      "description": "Create a different opening question for each person in a conversation.",
+      "category": "agents",
+      "date": "2023-12-26",
+      "archive": false,
+      "links": [
+        {
+          "label": "Case study",
+          "href": "https://github.com/thechenyuzhang/CharlieChenyuZhang/tree/main/cases/icebreaking"
+        }
+      ]
+    },
+    {
+      "slug": "llm-eval",
+      "title": "LLM Eval",
+      "description": "Explore how separate tutoring histories change the meaning of a follow-up.",
+      "category": "research",
+      "date": "2023-12-26",
+      "archive": false,
+      "links": [
+        {
+          "label": "Case study",
+          "href": "https://github.com/thechenyuzhang/CharlieChenyuZhang/tree/main/cases/llm-eval"
+        }
+      ]
+    },
+    {
+      "slug": "smart-journal",
+      "title": "ProjectSmart",
+      "description": "Reflect on the same event in English and Chinese without changing the facts.",
+      "category": "products",
+      "date": "2023-12-26",
+      "archive": false,
+      "links": [
+        {
+          "label": "Case study",
+          "href": "https://github.com/thechenyuzhang/CharlieChenyuZhang/tree/main/cases/smart-journal"
+        }
+      ]
+    },
+    {
+      "slug": "relief",
+      "title": "RELIEF",
+      "description": "Trace an error, a request for help and a retry in a remote programming study.",
+      "category": "research",
+      "date": "2023-12-26",
+      "archive": false,
+      "links": [
+        {
+          "label": "Case study",
+          "href": "https://github.com/thechenyuzhang/CharlieChenyuZhang/tree/main/cases/relief"
+        }
+      ]
+    },
+    {
+      "slug": "globe",
+      "title": "Rotating Globe",
+      "description": "Explore how geographic points, routes and motion make connections visible on a Three.js globe.",
+      "category": "creative",
+      "date": "2023-10-02",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/rotating-globe"
+        }
+      ]
+    },
+    {
+      "slug": "awuawu",
+      "title": "Awuawu",
+      "description": "Use different words for a movement to help a runner clear an obstacle.",
+      "category": "education",
+      "date": "2023-09-15",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/awuawu"
+        }
+      ]
+    },
+    {
+      "slug": "twitch-discovery",
+      "title": "Twitch Discovery",
+      "description": "Follow a game search through two requests, from its name to a set of streams and clips.",
+      "category": "products",
+      "date": "2023-07-16",
+      "archive": false,
+      "links": [
+        {
+          "label": "React client",
+          "href": "https://github.com/thechenyuzhang/twitchfe"
+        },
+        {
+          "label": "Search guide",
+          "href": "https://github.com/thechenyuzhang/twitch"
+        }
+      ]
+    },
+    {
+      "slug": "coding-sandbox",
+      "title": "AutoAGI",
+      "description": "Compare the original delegation concept with a sandbox that previews a proposed React edit.",
+      "category": "agents",
+      "date": "2023-05-20",
+      "archive": false,
+      "links": [
+        {
+          "label": "Sandbox case study",
+          "href": "https://github.com/thechenyuzhang/CharlieChenyuZhang/tree/main/cases/coding-sandbox"
+        },
+        {
+          "label": "Concept site",
+          "href": "https://github.com/thechenyuzhang/autoagi.ai"
+        }
+      ]
+    },
+    {
+      "slug": "gpts-school",
+      "title": "GPTs.school",
+      "description": "Explore two prototype screens for discussing a whitepaper and drafting a proposal.",
+      "category": "education",
+      "date": "2023-05-17",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/gpts.school"
+        }
+      ]
+    },
+    {
+      "slug": "miracleplus",
+      "title": "MiraclePlus VC Copilot",
+      "description": "Draft startup ideas and feasibility questions from a founder profile.",
+      "category": "agents",
+      "date": "2023-04-04",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/miracleplus"
+        }
+      ]
+    },
+    {
+      "slug": "insurance-assistant",
+      "title": "Manulife GPT",
+      "description": "Prototype an insurance conversation with a guided intake prompt.",
+      "category": "agents",
+      "date": "2023-03-28",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/manulife-gpt-starter"
+        }
+      ]
+    },
+    {
+      "slug": "resume-template",
+      "title": "React Résumé Template",
+      "description": "Follow a profile edit across two sections, then inspect how a gallery reuses six photos.",
+      "category": "engineering",
+      "date": "2023-02-05",
+      "archive": true,
+      "links": [
+        {
+          "label": "Profile",
+          "href": "https://github.com/thechenyuzhang/landinage-page-template"
+        },
+        {
+          "label": "Gallery",
+          "href": "https://github.com/thechenyuzhang/nfm"
+        }
+      ]
+    },
+    {
+      "slug": "countdown",
+      "title": "Countdown",
+      "description": "See how much time remains before upcoming milestones.",
+      "category": "products",
+      "date": "2023-02-04",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/countdown"
+        }
+      ]
+    },
+    {
+      "slug": "voice-tutor",
+      "title": "Voice Language Tutor",
+      "description": "Practice a spoken conversation with a tutor that listens and answers aloud.",
+      "category": "education",
+      "date": "2023-02-01",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/virtual-assistant-gpt"
+        }
+      ]
+    },
+    {
+      "slug": "meme-collectibles",
+      "title": "0xedu · Collectible Memes",
+      "description": "Preview a local image alongside examples of collectible memes.",
+      "category": "creative",
+      "date": "2023-01-18",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/0xedu.xyz"
+        }
+      ]
+    },
+    {
+      "slug": "opportunity-directory",
+      "title": "Call from Afar",
+      "description": "Browse a sample directory of grants, programs and open calls.",
+      "category": "products",
+      "date": "2022-08-02",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/call-from-afar"
+        }
+      ]
+    },
+    {
+      "slug": "pecunia",
+      "title": "Pecunia",
+      "description": "Compare sample spending across categories in a table and chart.",
+      "category": "products",
+      "date": "2022-06-02",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/project-pecunia"
+        }
+      ]
+    },
+    {
+      "slug": "search-timing",
+      "title": "Company Search",
+      "description": "What if an earlier search fails after the latest results have already arrived?",
+      "category": "engineering",
+      "date": "2021-09-23",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/together-software-interview"
+        }
+      ]
+    },
+    {
+      "slug": "trivia-gophers",
+      "title": "TriviaGophers",
+      "description": "A trivia game that Manulife teams used to open their daily standups.",
+      "category": "products",
+      "date": "2021-09-23",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/TriviaGophers"
+        }
+      ]
+    },
+    {
+      "slug": "flatmap",
+      "title": "JavaScript · From map to flatMap",
+      "description": "Predict which brackets disappear when flatMap replaces map, then check the result in JavaScript.",
+      "category": "education",
+      "date": "2021-04-29",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/composing-software-monad"
+        }
+      ]
+    },
+    {
+      "slug": "doodlenet",
+      "title": "STEM for FEM · DoodleNet",
+      "description": "Draw a circle, add a stem and watch the classifier reconsider its first guess.",
+      "category": "education",
+      "date": "2021-01-23",
+      "archive": false,
+      "links": [
+        {
+          "label": "Drawing exercise",
+          "href": "https://github.com/thechenyuzhang/ml5-exploration"
+        },
+        {
+          "label": "Demo",
+          "href": "https://github.com/thechenyuzhang/stem4fem-live-demo"
+        },
+        {
+          "label": "Solution",
+          "href": "https://github.com/thechenyuzhang/stem4fem-answer"
+        }
+      ]
+    },
+    {
+      "slug": "pet-theory",
+      "title": "Pet Theory · CSV Imports",
+      "description": "A Firestore lab checks every customer ID before writing the first batch of 500 records.",
+      "category": "engineering",
+      "date": "2020-05-18",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/modules"
+        }
+      ]
+    },
+    {
+      "slug": "java-algorithms",
+      "title": "Java Algorithms",
+      "description": "Practice binary and matrix search in Java with matching tests.",
+      "category": "engineering",
+      "date": "2020-03-16",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/coding-questions-app"
+        }
+      ]
+    },
+    {
+      "slug": "paper-recommender",
+      "title": "Paper Recommender",
+      "description": "Inspect a discovery dashboard and a proposed ranking rule that makes keyword matches visible.",
+      "category": "research",
+      "date": "2020-03-10",
+      "archive": false,
+      "links": [
+        {
+          "label": "Dashboard",
+          "href": "https://github.com/thechenyuzhang/research-paper-recommender-sys"
+        },
+        {
+          "label": "API design",
+          "href": "https://github.com/thechenyuzhang/research-paper-recommender-api"
+        }
+      ]
+    },
+    {
+      "slug": "bitbybit",
+      "title": "BitByBit.Life",
+      "description": "Compare two early pitches for the same venture, from workplace wellness to a voice companion.",
+      "category": "products",
+      "date": "2019-11-24",
+      "archive": false,
+      "links": [
+        {
+          "label": "Voice companion",
+          "href": "https://github.com/thechenyuzhang/B3LandingV2"
+        },
+        {
+          "label": "Workplace wellness",
+          "href": "https://github.com/thechenyuzhang/BitByBit.Life-LandingPage"
+        },
+        {
+          "label": "Bot archive",
+          "href": "https://github.com/thechenyuzhang/BitByBitBot"
+        }
+      ]
+    },
+    {
+      "slug": "graphql-feed",
+      "title": "GraphQL Feed Pagination",
+      "description": "A GraphQL resolver counts every matching link before returning the page a reader requested.",
+      "category": "engineering",
+      "date": "2019-11-09",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/graphql-sample"
+        }
+      ]
+    },
+    {
+      "slug": "plan-recognition",
+      "title": "Recognizing Goals from Actions",
+      "description": "Explore 43 campus plans to see how missing observations and misleading clues affect goal recognition.",
+      "category": "research",
+      "date": "2019-04-27",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/Plan-Recognition-as-Planning-Revisited"
+        }
+      ]
+    },
+    {
+      "slug": "dietsense",
+      "title": "DietSense",
+      "description": "Preview the landing screen for a proposed coaching platform.",
+      "category": "products",
+      "date": "2019-04-12",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/DietSense"
+        }
+      ]
+    },
+    {
+      "slug": "itinerary",
+      "title": "Travel Itinerary Planner",
+      "description": "Our team built a planner that resolves competing activities in the same time slot.",
+      "category": "products",
+      "date": "2019-04-04",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/travel_itinerary_planner"
+        }
+      ]
+    },
+    {
+      "slug": "restaurant-bookings",
+      "title": "Restaurant Reservations",
+      "description": "Manage restaurant bookings and check upcoming reservations from the command line.",
+      "category": "engineering",
+      "date": "2019-03-17",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/restaurant_reservations_api"
+        }
+      ]
+    },
+    {
+      "slug": "crossing",
+      "title": "Planning a River Crossing",
+      "description": "Compare two ways across a river and find which change in probability reverses the safer choice.",
+      "category": "research",
+      "date": "2019-03-12",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/csc2542"
+        }
+      ]
+    },
+    {
+      "slug": "tipaim",
+      "title": "TipAim · Finding a Mentor",
+      "description": "Explore a prototype that lets prospective students skip a slideshow and go straight to mentor profiles.",
+      "category": "education",
+      "date": "2019-03-10",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/n36_project"
+        }
+      ]
+    },
+    {
+      "slug": "handwriting",
+      "title": "Coding Hive · Handwriting Recognition",
+      "description": "Follow a handwriting request from image upload to transcription, including the wait between them.",
+      "category": "education",
+      "date": "2019-02-25",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/coding-hive"
+        }
+      ]
+    },
+    {
+      "slug": "library",
+      "title": "Library Circulation",
+      "description": "Track book loans and returns in a JavaScript library system.",
+      "category": "engineering",
+      "date": "2019-02-09",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/library-system"
+        }
+      ]
+    },
+    {
+      "slug": "uoft-social-feed",
+      "title": "U of T Social Feed",
+      "description": "Study HTML and CSS by recreating the University of Toronto’s Twitter page.",
+      "category": "creative",
+      "date": "2019-01-26",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/mock_uoft_twitter_page"
+        }
+      ]
+    },
+    {
+      "slug": "leaf-goals",
+      "title": "Leaf 2.0",
+      "description": "Improve the editor and analysis workflow for iStar goal models.",
+      "category": "research",
+      "date": "2018-12-26",
+      "archive": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/Leaf2.0"
+        }
+      ]
+    },
+    {
+      "slug": "nearest-neighbors",
+      "title": "Nearest Neighbors in Pictures",
+      "description": "Compare nine Iris decision boundaries and trace how nearby handwritten digits vote on a prediction.",
+      "category": "education",
+      "date": "2018-11-06",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/ml_models"
+        }
+      ]
+    },
+    {
+      "slug": "ml-notebooks",
+      "title": "Machine Learning Notebooks",
+      "description": "Explore the archived Colab starter file for a machine learning article.",
+      "category": "education",
+      "date": "2018-09-28",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/medium-ML-series"
+        }
+      ]
+    },
+    {
+      "slug": "dicee",
+      "title": "Dicee",
+      "description": "Roll virtual dice with a tap or a shake.",
+      "category": "creative",
+      "date": "2018-09-02",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/Dicee-iOS-App"
+        }
+      ]
+    },
+    {
+      "slug": "answer-ball",
+      "title": "Magic 8 Ball",
+      "description": "Shake the phone to reveal a randomized answer.",
+      "category": "creative",
+      "date": "2018-09-02",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/Magic-8-Ball-iOS-App-"
+        }
+      ]
+    },
+    {
+      "slug": "xylophone",
+      "title": "Xylophone",
+      "description": "Play notes on a touchscreen xylophone in my first iOS app.",
+      "category": "creative",
+      "date": "2018-09-02",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/Xylophone-iOS-App"
+        }
+      ]
+    },
+    {
+      "slug": "requirements-graph",
+      "title": "AIRE · Goal Extraction",
+      "description": "Follow a requirement from noun phrases to directed dependencies.",
+      "category": "research",
+      "date": "2018-05-09",
+      "archive": false,
+      "links": [
+        {
+          "label": "Case study",
+          "href": "https://github.com/thechenyuzhang/CharlieChenyuZhang/tree/main/cases/requirements-graph"
+        }
+      ]
+    },
+    {
+      "slug": "udiply",
+      "title": "Udiply",
+      "description": "Help job seekers explain their actions and results in résumé bullet points.",
+      "category": "products",
+      "date": "2017-03-28",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/udiply_landing_page"
+        }
+      ]
+    },
+    {
+      "slug": "checksum",
+      "title": "A Streaming Checksum in C",
+      "description": "Trace two byte streams to see why ABC and CBA produce the same checksum.",
+      "category": "engineering",
+      "date": "2017-02-06",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/git"
+        }
+      ]
+    },
+    {
+      "slug": "photo-renamer",
+      "title": "Photo Renamer",
+      "description": "Organize and rename batches of photos in a Java desktop app.",
+      "category": "engineering",
+      "date": "2017-01-19",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/PhotoRenamer"
+        }
+      ]
+    },
+    {
+      "slug": "emergency-chat",
+      "title": "Emergency Aid Chatbot",
+      "description": "A hackathon prototype for looking up first aid instructions by keyword.",
+      "category": "products",
+      "date": "2016-11-06",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/EmergencyAidChatBot"
+        }
+      ]
+    },
+    {
+      "slug": "submarine",
+      "title": "3D Submarine Game",
+      "description": "Explore underwater movement and camera controls in a 3D game built in C#.",
+      "category": "creative",
+      "date": "2016-10-28",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/3DSubmarineGame"
+        }
+      ]
+    },
+    {
+      "slug": "charity-raffle",
+      "title": "Gift the Code",
+      "description": "Record raffle tickets and donor information for Second Harvest.",
+      "category": "products",
+      "date": "2016-10-25",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/GiftTheCodeHackathon"
+        }
+      ]
+    },
+    {
+      "slug": "bikeways",
+      "title": "Toronto Bikeway Maps",
+      "description": "An ArcGIS workshop archive connects bike lane geometry to the data stored alongside it.",
+      "category": "education",
+      "date": "2016-10-25",
+      "archive": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/thechenyuzhang/WebAppTorontoBikeLanes"
+        }
+      ]
+    }
+  ]
+}
